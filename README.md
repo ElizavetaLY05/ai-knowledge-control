@@ -112,7 +112,7 @@
 | [02-business-processes](02-business-processes/) | Бизнес-процессы AS-IS и TO-BE, Gap Analysis, KPI |
 | [03-requirements](03-requirements/) | Функциональные и нефункциональные требования, User Stories, INVEST, Acceptance Criteria |
 | [04-use-cases](04-use-cases/) | UML Use Case Diagram и спецификации пользовательских сценариев |
-| 05-system-architecture | Архитектура информационной системы |
+| [05-system-architecture](05-system-architecture/) | Пятиуровневая архитектура, компонентная модель, ArchiMate, ADR |
 | 06-agent-model | Модель взаимодействия интеллектуальных агентов |
 | 07-data-and-integrations | Информационные потоки и интеграции |
 | 08-project-management | Product Backlog, Scrum, оценка трудоёмкости |
