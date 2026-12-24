@@ -20,7 +20,7 @@
 
 ## 3. Use Case Diagram
 
-![Use Case Diagram](use-case-diagram.svg)
+![Use Case Diagram](use-case-diagram.png)
 ## 4. Реестр детализированных сценариев
 
 | ID | Сценарий | Основной актор |
