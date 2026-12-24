@@ -114,8 +114,7 @@
 | [04-use-cases](04-use-cases/) | UML Use Case Diagram и спецификации пользовательских сценариев |
 | [05-system-architecture](05-system-architecture/) | Пятиуровневая архитектура, компонентная модель, ArchiMate, ADR |
 | [06-agent-model](06-agent-model/) | Спецификация интеллектуальных агентов, оркестрация, RAG, модель анализа ошибок |
-| 07-data-and-integrations | Информационные потоки и интеграции |
-| 08-project-management | Product Backlog, Scrum, оценка трудоёмкости |
+| [07-project-management](08-project-management/) | Product Backlog, оценка трудозатрат, Scrum, Sprint Planning, проектные метрики |
 | 09-research | Научно-исследовательские материалы |
 | 10-presentation | Презентация проекта |
 
