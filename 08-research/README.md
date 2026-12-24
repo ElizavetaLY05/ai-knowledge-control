@@ -50,6 +50,9 @@
 | [Systematic Review](systematic-review.md) | Методология и результаты систематического обзора |
 | [Research Results](research-results.md) | Основные результаты исследования |
 | [PRISMA Flowchart](prisma-flowchart.png) | Диаграмма отбора публикаций |
+| [Publications by Year](publications-by-year.png) | Распределение публикаций по годам |
+| [Thematic Synthesis](thematic-synthesis.png) | Направления тематического синтеза |
+| [Conceptual Agent Model](conceptual-agent-model.png) | Концептуальная модель агентного контроля знаний |
 
 ## 6. Основные показатели
 
