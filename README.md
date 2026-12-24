@@ -113,7 +113,7 @@
 | [03-requirements](03-requirements/) | Функциональные и нефункциональные требования, User Stories, INVEST, Acceptance Criteria |
 | [04-use-cases](04-use-cases/) | UML Use Case Diagram и спецификации пользовательских сценариев |
 | [05-system-architecture](05-system-architecture/) | Пятиуровневая архитектура, компонентная модель, ArchiMate, ADR |
-| 06-agent-model | Модель взаимодействия интеллектуальных агентов |
+| [06-agent-model](06-agent-model/) | Спецификация интеллектуальных агентов, оркестрация, RAG, модель анализа ошибок |
 | 07-data-and-integrations | Информационные потоки и интеграции |
 | 08-project-management | Product Backlog, Scrum, оценка трудоёмкости |
 | 09-research | Научно-исследовательские материалы |
