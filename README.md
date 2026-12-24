@@ -111,7 +111,7 @@
 | [01-product-description](01-product-description/) | Описание продукта и предметной области |
 | [02-business-processes](02-business-processes/) | Бизнес-процессы AS-IS и TO-BE, Gap Analysis, KPI |
 | [03-requirements](03-requirements/) | Функциональные и нефункциональные требования, User Stories, INVEST, Acceptance Criteria |
-| 04-use-cases | Диаграмма и спецификации Use Case |
+| [04-use-cases](04-use-cases/) | UML Use Case Diagram и спецификации пользовательских сценариев |
 | 05-system-architecture | Архитектура информационной системы |
 | 06-agent-model | Модель взаимодействия интеллектуальных агентов |
 | 07-data-and-integrations | Информационные потоки и интеграции |
