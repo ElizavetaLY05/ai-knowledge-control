@@ -108,7 +108,7 @@
 
 | Раздел | Содержание |
 |---|---|
-| 01-product-description | Описание продукта и предметной области |
+| [01-product-description](01-product-description/) | Описание продукта и предметной области |
 | 02-business-processes | Бизнес-процессы AS-IS и TO-BE |
 | 03-requirements | Требования, User Stories, INVEST, критерии приёмки |
 | 04-use-cases | Диаграмма и спецификации Use Case |
