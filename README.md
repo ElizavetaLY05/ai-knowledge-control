@@ -109,7 +109,7 @@
 | Раздел | Содержание |
 |---|---|
 | [01-product-description](01-product-description/) | Описание продукта и предметной области |
-| 02-business-processes | Бизнес-процессы AS-IS и TO-BE |
+| [02-business-processes](02-business-processes/) | Бизнес-процессы AS-IS и TO-BE, Gap Analysis, KPI |
 | 03-requirements | Требования, User Stories, INVEST, критерии приёмки |
 | 04-use-cases | Диаграмма и спецификации Use Case |
 | 05-system-architecture | Архитектура информационной системы |
