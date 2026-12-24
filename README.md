@@ -115,8 +115,7 @@
 | [05-system-architecture](05-system-architecture/) | Пятиуровневая архитектура, компонентная модель, ArchiMate, ADR |
 | [06-agent-model](06-agent-model/) | Спецификация интеллектуальных агентов, оркестрация, RAG, модель анализа ошибок |
 | [07-project-management](08-project-management/) | Product Backlog, оценка трудозатрат, Scrum, Sprint Planning, проектные метрики |
-| 09-research | Научно-исследовательские материалы |
-| 10-presentation | Презентация проекта |
+| [09-presentation](09-presentation/) | Научная презентация, архитектура системы и результаты проектирования |
 
 ## Методы и инструменты
 
